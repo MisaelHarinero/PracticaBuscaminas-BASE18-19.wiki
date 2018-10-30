@@ -10,7 +10,7 @@
 ***
 * [Manual De Usuario](https://github.com/MisaelHarinero/PracticaBuscaminas-BASE18-19/wiki/Manual-De-Usuario#como-jugar-al-buscaminas)
 * [Manual de Instalacion](https://github.com/MisaelHarinero/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Instalacion)
-* Mejoras Propuestas
+* [Mejoras Propuestas](https://github.com/MisaelHarinero/PracticaBuscaminas-BASE18-19/wiki/Mejoras-Propuestas)
 * Pagina Web del Editor
 
 
