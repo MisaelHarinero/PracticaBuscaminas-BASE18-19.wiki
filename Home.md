@@ -8,7 +8,7 @@
 # CONTENIDO DE LA WIKI DEL BUSCAMINAS
 
 ***
-* Manual de Usuario
+* [Manual De Usuario](https://github.com/MisaelHarinero/PracticaBuscaminas-BASE18-19/wiki/Manual-De-Usuario#como-jugar-al-buscaminas)
 * Manual de Instalacion
 * Mejoras Propuestas
 * Pagina Web del Editor
