@@ -1,4 +1,4 @@
 # Como Jugar al BuscaMinas
-1 Abres una casilla y rezas para que no se a una mina y te explote en la cara. Principalmente buscamos los 0 para que abra las casillas que no son minas en expasion y nos permitan inciar el juego de manera mas comoda. En si en lo que consiste el juego es en abrir todas las casillas que no son minas en el menor tiempo posible. Al abrir una Casilla esta nos indicara el numero de minas que tiene alrededor.
+ Abres una casilla y rezas para que no se a una mina y te explote en la cara. Principalmente buscamos los 0 para que abra las casillas que no son minas en expasion y nos permitan inciar el juego de manera mas comoda. En si en lo que consiste el juego es en abrir todas las casillas que no son minas en el menor tiempo posible. Al abrir una Casilla esta nos indicara el numero de minas que tiene alrededor.
 
-Para recordar donde hay una mina, le pondremos una banderita en cima de la casilla, esta casilla al tenerla no podra accionarse al menos que se la quitemos, es decir  ademas de advertirnos que puede o no haber una mina, nos impide accionar la casilla.
+ Para recordar donde hay una mina, le pondremos una banderita en cima de la casilla, esta casilla al tenerla no podra accionarse al menos que se la quitemos, es decir  ademas de advertirnos que puede o no haber una mina, nos impide accionar la casilla.
