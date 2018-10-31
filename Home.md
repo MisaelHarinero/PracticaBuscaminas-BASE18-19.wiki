@@ -4,6 +4,7 @@
 
 **CURSO:** 2018-2019
 
+![imagen](https://github.com/MisaelHarinero/PracticaBuscaminas-BASE18-19/blob/master/resource/capturaBuscaMinas.png?raw=true)
 
 # CONTENIDO DE LA WIKI DEL BUSCAMINAS
 
