@@ -1,5 +1,5 @@
 # ¿ Cómo instalamos el BuscaMinas ?
-El buscaminas no lo tenemos que instalar, si no que tenemos que ejecutar el Jar Ejecutable, o el Exe. 
+El buscaminas no lo tenemos que instalar, si no que tenemos que ejecutar el [Jar Ejecutable](https://github.com/MisaelHarinero/PracticaBuscaminas-BASE18-19/releases/tag/1.0), o el Exe. 
 ## ¿ Cómo hacemos el Jar Ejecutable ?
 En nuestro IDE en este caso Eclipse, nos vamos al proyecto y seleccionamos exportar, luego en la seccion de Java seleccionamos la opción de   Runnable Jar. Le damos nombre y le damos a finalizar.
 ## ¿ Cómo hacemos el Exe Ejecutable ?
